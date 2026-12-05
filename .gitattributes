@@ -1,9 +1,6 @@
 # Auto-detect text files and perform LF normalization
 * text=auto
 
-# Denote all Python files as text
-*.py text
-
 # Denote all shell scripts as text
 *.sh text
 
@@ -55,7 +52,6 @@
 
 # Line endings
 *.sh eol=lf
-*.py eol=lf
 *.md eol=lf
 *.yaml eol=lf
 *.yml eol=lf
@@ -67,7 +63,6 @@ Makefile eol=lf
 Dockerfile eol=lf
 
 # Language-specific attributes
-*.py diff=python
 *.js diff=javascript
 *.ts diff=typescript
 *.rs diff=rust

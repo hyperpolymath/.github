@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: MPL-2.0
+[package]
+name = "workflow-contracts"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Fail-closed workflow contract checker for hyperpolymath/.github (tooling only)"
+
+[dependencies]
+saphyr-parser = "=0.4.1"
+
+[profile.release]
+opt-level = 2

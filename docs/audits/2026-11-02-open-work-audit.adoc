@@ -66,7 +66,7 @@ merged by PR #24 and repairs the source:
 * The inline smtp-notify-action comment now names the v0.5.1 commit.
 * `.github/workflows/workflow-contracts.yml`,
   `.github/scripts/check-workflow-contracts.sh`, and
-  `.github/scripts/check_workflow_contracts.py` add YAML-aware regression
+  `.github/scripts/workflow-contracts/src/main.rs` add YAML-aware regression
   checks for moved reusable coordinates, floating reusable pins, quoted
   `uses:` values, SPDX placement, lockfile coverage, synthetic reusable-only
   lock edges, duplicate YAML keys, and every stale inline notification SHA.
