@@ -43,3 +43,6 @@ harden/
 *.temp
 tmp/
 temp/
+
+# workflow contract checker build output
+.github/scripts/workflow-contracts/target/
